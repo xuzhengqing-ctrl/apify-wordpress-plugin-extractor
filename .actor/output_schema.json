@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "WordPress Plugin and Developer Extractor Output",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "WordPress.org Plugins",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

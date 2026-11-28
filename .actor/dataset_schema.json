@@ -1,0 +1,26 @@
+{
+  "actorSpecification": 1,
+  "title": "WordPress.org Plugins",
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "name",
+          "slug",
+          "activeInstalls",
+          "rating",
+          "numRatings",
+          "authorName",
+          "homepage",
+          "testedWpVersion",
+          "lastUpdated",
+          "pluginUrl"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "title": "WordPress Plugin and Developer Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "search": {
+      "title": "Search Keyword (Optional)",
+      "type": "string",
+      "description": "Optional search phrase to query WordPress.org plugins (e.g., woocommerce, seo, crm, ai, booking). Leave empty to browse by list.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "browse": {
+      "title": "Browse List",
+      "type": "string",
+      "description": "Plugin directory ranking to browse when search is empty.",
+      "editor": "select",
+      "default": "popular",
+      "enum": ["popular", "updated", "new", "top-rated", "featured"],
+      "enumTitles": ["Popular", "Recently Updated", "Newest Plugins", "Top Rated", "Featured"]
+    },
+    "tag": {
+      "title": "Tag Filter (Optional)",
+      "type": "string",
+      "description": "Optional WordPress plugin tag slug (e.g., ecommerce, analytics, security, forms).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "author": {
+      "title": "Author Username (Optional)",
+      "type": "string",
+      "description": "Optional WordPress.org author handle (e.g., automattic, yoast, wpmudev).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "pluginSlugsOrUrls": {
+      "title": "Direct Plugin URLs or Slugs (Optional)",
+      "type": "array",
+      "description": "Optional list of direct wordpress.org/plugins/... URLs or plugin slugs (e.g., woocommerce, elementor).",
+      "editor": "stringList",
+      "default": []
+    },
+    "minActiveInstalls": {
+      "title": "Minimum Active Installations",
+      "type": "integer",
+      "description": "Filter out plugins with fewer active installations than this threshold (0 for no limit).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    },
+    "minRating": {
+      "title": "Minimum Star Rating (0 to 5)",
+      "type": "number",
+      "description": "Filter out plugins with a star rating below this score (0 for no limit).",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "onlyWithHomepage": {
+      "title": "Only Plugins With Developer Website",
+      "type": "boolean",
+      "description": "Return only plugins that include a public developer or product homepage URL.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "maxItems": {
+      "title": "Maximum Plugins to Extract",
+      "type": "integer",
+      "description": "Maximum number of plugin records to output.",
+      "editor": "number",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 3000
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "apify-wordpress-plugin-extractor",
+  "title": "WordPress Plugin and Developer Extractor",
+  "description": "Extract WordPress.org plugin profiles, active installations, ratings, developer websites, support resolution metrics, and update dates without proxies.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
